@@ -1,4 +1,4 @@
-**# Liri Node App **
+# Liri Node App
 ### Siri's little sister. 
 
 ## Packages Used
