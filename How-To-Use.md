@@ -14,5 +14,5 @@ into terminal.
   
 **(b)** =
 
-    any artist, movie, or song that you like
+any artist, movie, or song that you like
    
