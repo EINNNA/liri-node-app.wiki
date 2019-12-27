@@ -1,5 +1,5 @@
 
-    type _node liri **(a) (b)**_ in terminal
+    type node liri **(a) (b)** in terminal
 
 **(a)** = 
     concert-this // to search for concerts
