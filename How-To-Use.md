@@ -1,5 +1,6 @@
+#Type the below
 
-    type node liri **(a) (b)** in terminal
+node liri **(a) (b)**
 
 **(a)** = 
     concert-this // to search for concerts
